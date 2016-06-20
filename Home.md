@@ -1,5 +1,5 @@
 # Welcome to the hello-world wiki!
 
-* * some description
-* * of this repo
+* some description
+* of this repo
 
